@@ -1,6 +1,10 @@
 {
   "reports": [
     {
+      "date": "2026-12-25",
+      "file": "screen_result_20261225.json"
+    },
+    {
       "date": "2026-12-24",
       "file": "screen_result_20261224.json"
     },
@@ -35,10 +39,6 @@
     {
       "date": "2026-12-14",
       "file": "screen_result_20261214.json"
-    },
-    {
-      "date": "2026-12-11",
-      "file": "screen_result_20261211.json"
     }
   ]
 }
